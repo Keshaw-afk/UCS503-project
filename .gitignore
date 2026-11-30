@@ -1,0 +1,12 @@
+# Whitelist: only the code (app/) and training results (results/) are published.
+/*
+!/.gitignore
+!/README.md
+!/app/
+!/results/
+
+# never publish environments, caches or coverage data
+app/.venv/
+__pycache__/
+*.pyc
+.coverage

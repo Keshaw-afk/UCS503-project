@@ -1,0 +1,5 @@
+# CPU-only torch: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+transformers
+gradio
+datasets      # only for check_models.py

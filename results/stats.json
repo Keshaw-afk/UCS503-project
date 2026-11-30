@@ -1,0 +1,13 @@
+{
+ "gpu": "Tesla T4",
+ "teacher_cache_seconds": 58.85756015777588,
+ "teacher_cache_sentences": 68221,
+ "teacher_sent_per_sec": 1159.086442202567,
+ "teacher_test_acc": 0.9243119266055045,
+ "teacher_test_f1": 0.9242545485175202,
+ "teacher_train_acc": 0.9865428799174755,
+ "teacher_val_acc": 0.9848574821852731,
+ "train_share_maxprob_ge_0_99": 0.8739625215530396,
+ "train_share_maxprob_ge_0_9": 0.9734764695167542,
+ "test_share_maxprob_ge_0_99": 0.7947247624397278
+}
